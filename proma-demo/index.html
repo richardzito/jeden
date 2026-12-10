@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PROMA Jacek Daniel — żurawie słupowe, prowadnice, trójnogi</title>
+  <meta name="description" content="Żurawie słupowe do pomp bez rejestracji w UDT, prowadnice ze stali nierdzewnej, trójnogi i wciągarki bramowe. Projekt, produkcja i montaż w całej Polsce. Tel. 601 568 161.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "PROMA Jacek Daniel Sp. z o.o.",
+    "description": "Żurawie słupowe, prowadnice pomp i mieszadeł, trójnogi, wciągarki bramowe, osprzęt do oczyszczalni i biogazowni.",
+    "telephone": "+48 601 568 161",
+    "email": "jacekdaniel@wp.pl",
+    "address": { "@type": "PostalAddress", "streetAddress": "ul. Wojskowa 8a/29", "postalCode": "60-792", "addressLocality": "Poznań", "addressCountry": "PL" },
+    "areaServed": "PL",
+    "url": "https://promajacekdanielspolka.pl/"
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<header class="hd">
+  <div class="hd__in">
+    <a class="hd__logo" href="#top" aria-label="PROMA Jacek Daniel — początek strony">
+      <img src="assets/img/logo.png" alt="Proma Jacek Daniel — żurawie słupowe, prowadnice, trójnogi" width="407" height="72">
+    </a>
+    <nav class="hd__nav" aria-label="Główna">
+      <a href="#realizacje">Realizacje</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#proces">Jak działamy</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="hd__cta">
+      <a class="btn btn--line btn--sm" href="tel:+48601568161" data-ev="phone_click" data-loc="header">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        <span>601 568 161</span>
+      </a>
+      <button type="button" class="btn btn--blue btn--sm js-lead" data-loc="header">Wyceń żuraw</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO: przekrój przepompowni 3D + konfigurator -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="hero__copy">
+      <p class="eyebrow">Żurawie słupowe · Prowadnice · Trójnogi</p>
+      <h1 id="hero-h">Pompa na górze w&nbsp;2&nbsp;minuty. <span>Bez&nbsp;dźwigu. Bez&nbsp;UDT.</span></h1>
+      <p class="lead">Projektujemy, produkujemy i montujemy osprzęt do przepompowni. Stal nierdzewna lub ocynk. Cała Polska.</p>
+      <div class="ctas" data-hero-ctas>
+        <a class="btn btn--dark" href="tel:+48601568161" data-ev="phone_click" data-loc="hero">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          601 568 161
+        </a>
+        <button type="button" class="btn btn--blue js-lead" data-loc="hero">Wyceń żuraw</button>
+      </div>
+      <ul class="hero__facts">
+        <li><b>20+</b> lat w wod-kan</li>
+        <li><b>CE</b> bez dozoru UDT</li>
+        <li><b>360°</b> obrót ramienia</li>
+      </ul>
+    </div>
+
+    <div class="stage is-loading" data-crane>
+      <canvas role="img" aria-label="Model 3D: przekrój przepompowni z żurawiem słupowym PROMA. Przeciągnij, aby obrócić."></canvas>
+      <img class="stage__fallback" src="assets/img/zpr-przepompownia.webp" alt="Żuraw słupowy PROMA ze stali nierdzewnej nad przepompownią" width="768" height="768" loading="lazy">
+      <div class="stage__hot"></div>
+      <div class="stage__load" aria-hidden="true"><span></span>Ładuję model 3D</div>
+      <p class="stage__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 12h8M8 12l3-3M8 12l3 3M16 12l-3-3M16 12l-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Przeciągnij, by obrócić
+      </p>
+      <div class="lift">
+        <button type="button" class="lift__btn" aria-describedby="lift-desc">
+          <span class="lift__fill" aria-hidden="true"></span>
+          <span class="lift__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="lift__lbl">Przytrzymaj, aby wyciągnąć pompę</span>
+        </button>
+        <p class="lift__readout" aria-hidden="true">Pompa −3,5 m</p>
+        <p class="sr" id="lift-desc">Przytrzymaj przycisk myszą, palcem lub spacją. Puszczenie zatrzymuje ładunek.</p>
+      </div>
+      <p class="stage__toast" role="status"></p>
+      <p class="sr lift__live" aria-live="polite"></p>
+    </div>
+
+    <aside class="cfg" aria-labelledby="cfg-h">
+      <div class="cfg__head">
+        <h2 id="cfg-h">Skonfiguruj żuraw</h2>
+        <span class="cfg__live"><i aria-hidden="true"></i>na żywo w 3D</span>
+      </div>
+
+      <div class="cfg__row">
+        <span class="cfg__k" id="k-type">Typ</span>
+        <div class="seg" role="radiogroup" aria-labelledby="k-type" data-key="type">
+          <span class="seg__pill" aria-hidden="true"></span>
+          <button type="button" role="radio" aria-checked="true" data-v="zpr">Stały</button>
+          <button type="button" role="radio" aria-checked="false" data-v="zprp">Przenośny</button>
+          <button type="button" role="radio" aria-checked="false" data-v="trp">Trójnóg</button>
+        </div>
+      </div>
+
+      <div class="cfg__row">
+        <span class="cfg__k" id="k-load">Udźwig <small>kg</small></span>
+        <div class="seg" role="radiogroup" aria-labelledby="k-load" data-key="load">
+          <span class="seg__pill" aria-hidden="true"></span>
+          <button type="button" role="radio" aria-checked="false" data-v="150">150</button>
+          <button type="button" role="radio" aria-checked="true" data-v="250">250</button>
+          <button type="button" role="radio" aria-checked="false" data-v="400">400</button>
+          <button type="button" role="radio" aria-checked="false" data-v="650">650</button>
+        </div>
+      </div>
+
+      <div class="cfg__row cfg__row--range" data-row="reach">
+        <label class="cfg__k" for="cfg-reach">Wysięg <output for="cfg-reach" data-out="reach">900 mm</output></label>
+        <input class="range" type="range" id="cfg-reach" min="600" max="1200" step="50" value="900" data-key="reach">
+      </div>
+
+      <div class="cfg__row" data-row="mat">
+        <span class="cfg__k" id="k-mat">Materiał</span>
+        <div class="sw" role="radiogroup" aria-labelledby="k-mat" data-key="mat">
+          <button type="button" role="radio" aria-checked="false" data-v="galv"><i class="sw__c sw__c--galv" aria-hidden="true"></i>Ocynk</button>
+          <button type="button" role="radio" aria-checked="false" data-v="304"><i class="sw__c sw__c--304" aria-hidden="true"></i>AISI 304</button>
+          <button type="button" role="radio" aria-checked="true" data-v="316"><i class="sw__c sw__c--316" aria-hidden="true"></i>AISI 316</button>
+        </div>
+      </div>
+
+      <div class="cfg__row cfg__row--range">
+        <label class="cfg__k" for="cfg-depth">Głębokość studni <output for="cfg-depth" data-out="depth">3,5 m</output></label>
+        <input class="range" type="range" id="cfg-depth" min="2" max="6" step="0.5" value="3.5" data-key="depth">
+      </div>
+
+      <div class="cfg__sum">
+        <p class="cfg__model"><b data-out="model">ŻPR 250</b><span data-out="matname">AISI 316</span></p>
+        <ul class="cfg__spec">
+          <li data-out="l1">Wysięg 900 mm · lina Ø5 mm</li>
+          <li data-out="l2">Prowadnice PR 50 · 3,5 m</li>
+          <li data-out="l3">Bez UDT · CE · obrót 360°</li>
+        </ul>
+        <button type="button" class="btn btn--blue btn--block js-lead" data-loc="configurator" data-with-cfg>Wyceń tę konfigurację</button>
+        <a class="cfg__tel" href="tel:+48601568161" data-ev="phone_click" data-loc="configurator">albo zadzwoń: <b>601 568 161</b></a>
+      </div>
+    </aside>
+  </section>
+
+  <!-- liczby -->
+  <section class="facts" aria-label="PROMA w liczbach">
+    <ul class="facts__in wrap">
+      <li class="rev"><b><span data-count="20">20</span>+</b><p>lat w wodociągach i&nbsp;kanalizacji</p></li>
+      <li class="rev"><b><span data-count="650">650</span><small>kg</small></b><p>udźwigu w&nbsp;standardzie</p></li>
+      <li class="rev"><b><span data-count="12">12</span><small>m</small></b><p>prowadnice ze wspornikiem pośrednim</p></li>
+      <li class="rev"><b>0</b><p>formalności w&nbsp;UDT</p></li>
+    </ul>
+  </section>
+
+  <!-- 2. REALIZACJE -->
+  <section class="sec" id="realizacje" aria-labelledby="real-h">
+    <div class="wrap sec__head sec__head--row">
+      <div>
+        <h2 id="real-h">Realizacje</h2>
+        <p>Oczyszczalnie, przepompownie, biogazownie.</p>
+      </div>
+      <div class="car__nav">
+        <button type="button" class="iconbtn js-car" data-d="-1" aria-label="Poprzednie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="iconbtn js-car" data-d="1" aria-label="Następne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+    <div class="car" role="region" aria-label="Realizacje — przewiń w bok" tabindex="0">
+      <div class="car__track">
+        <article class="car__item"><button type="button" class="car__img" data-lb="0" aria-label="Powiększ: przepompownia sieciowa"><img src="assets/img/zpr-przepompownia.webp" alt="Żuraw słupowy AISI 316 nad przepompownią sieciową" width="768" height="768" loading="lazy" draggable="false"></button><p class="car__cap"><b>Przepompownia sieciowa</b><span>ŻPR 250 · AISI 316</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="1" aria-label="Powiększ: osadnik wtórny"><img src="assets/img/zpr-osadnik.webp" alt="Żuraw słupowy na kładce nad osadnikiem wtórnym oczyszczalni" width="768" height="850" loading="lazy" draggable="false"></button><p class="car__cap"><b>Osadnik wtórny</b><span>ŻPR/P · AISI 304</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="2" aria-label="Powiększ: komora reaktora"><img src="assets/img/zpr-strop.webp" alt="Ocynkowany żuraw słupowy na stropie komory reaktora biologicznego" width="780" height="1200" loading="lazy" draggable="false"></button><p class="car__cap"><b>Komora reaktora biologicznego</b><span>ŻPR · ocynk ogniowy</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="3" aria-label="Powiększ: studnia rewizyjna"><img src="assets/img/trojnog-trawnik.webp" alt="Aluminiowy trójnóg nad włazem studni na trawniku" width="768" height="768" loading="lazy" draggable="false"></button><p class="car__cap"><b>Studnia rewizyjna</b><span>Trójnóg TRP 150</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="4" aria-label="Powiększ: mieszadło w komorze"><img src="assets/img/prowadnice-1.webp" alt="Prowadnice z mieszadłem w komorze betonowej" width="450" height="800" loading="lazy" draggable="false"></button><p class="car__cap"><b>Mieszadło w komorze</b><span>Prowadnice PR 100</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="5" aria-label="Powiększ: zbiornik z mieszadłem"><img src="assets/img/wpr-101.webp" alt="Wciągarka z prowadnicą WPR 101 nad zbiornikiem z barierką" width="768" height="1024" loading="lazy" draggable="false"></button><p class="car__cap"><b>Zbiornik z mieszadłem</b><span>WPR 101 · obrót ±90°</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="6" aria-label="Powiększ: stacja zlewcza"><img src="assets/img/bramowa.webp" alt="Mobilna wciągarka bramowa przy budynku stacji" width="768" height="432" loading="lazy" draggable="false"></button><p class="car__cap"><b>Stacja zlewcza</b><span>Wciągarka bramowa</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="7" aria-label="Powiększ: kładka nad zbiornikiem"><img src="assets/img/zpp-kladka.webp" alt="Przenośny żuraw ŻPp na kładce nad zbiornikiem" width="768" height="1024" loading="lazy" draggable="false"></button><p class="car__cap"><b>Kładka nad zbiornikiem</b><span>ŻPp · przenośny</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="8" aria-label="Powiększ: komora technologiczna"><img src="assets/img/zp-taras.webp" alt="Żuraw ŻP na zamówienie przy budynku technologicznym" width="768" height="576" loading="lazy" draggable="false"></button><p class="car__cap"><b>Komora technologiczna</b><span>ŻP · wykonanie specjalne</span></p></article>
+        <article class="car__item"><button type="button" class="car__img" data-lb="9" aria-label="Powiększ: biogazownia rolnicza"><img src="assets/img/biogazownia.webp" alt="Zbiorniki biogazowni rolniczej za polem rzepaku" width="768" height="768" loading="lazy" draggable="false"></button><p class="car__cap"><b>Biogazownia rolnicza</b><span>Prowadnice mieszadeł · włazy</span></p></article>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="ctas ctas--center">
+        <a class="btn btn--dark" href="tel:+48601568161" data-ev="phone_click" data-loc="realizacje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>601 568 161</a>
+        <button type="button" class="btn btn--blue js-lead" data-loc="realizacje">Wyceń żuraw</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. OFERTA + PROCES -->
+  <section class="sec sec--mist" id="oferta" aria-labelledby="off-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 id="off-h">Co robimy</h2>
+        <p>Od jednej studni po całą oczyszczalnię.</p>
+      </div>
+      <div class="offer">
+        <article class="offer__item offer__item--wide rev">
+          <div class="offer__img"><img src="assets/img/zpr-budynek.webp" alt="Żuraw słupowy ze stali nierdzewnej przy budynku pompowni" width="768" height="904" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Żurawie słupowe</h3>
+            <p>70–650 kg · wysięg do 1200 mm</p>
+            <button type="button" class="offer__go js-lead" data-product="Żuraw słupowy" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="offer__item rev">
+          <div class="offer__img"><img src="assets/img/zpp-kladka.webp" alt="Żuraw przenośny na kładce" width="768" height="1024" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Żurawie przenośne</h3>
+            <p>Jeden żuraw, wiele studni</p>
+            <button type="button" class="offer__go js-lead" data-product="Żuraw przenośny" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="offer__item rev">
+          <div class="offer__img"><img src="assets/img/prowadnice-2.webp" alt="Prowadnice pompy zamocowane na ścianie zbiornika" width="450" height="800" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Prowadnice</h3>
+            <p>Do 12 m · kąt co 5°</p>
+            <button type="button" class="offer__go js-lead" data-product="Prowadnice" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="offer__item rev">
+          <div class="offer__img"><img src="assets/img/trojnog.webp" alt="Aluminiowy trójnóg TRP 150 rozstawiony nad studnią" width="768" height="1024" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Trójnogi</h3>
+            <p>TRP 150 · mieści się w busie</p>
+            <button type="button" class="offer__go js-lead" data-product="Trójnóg" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="offer__item rev">
+          <div class="offer__img"><img src="assets/img/bramowa.webp" alt="Niebieska wciągarka bramowa przy stacji" width="768" height="432" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Wciągarki bramowe</h3>
+            <p>Mobilne · spadki do 20%</p>
+            <button type="button" class="offer__go js-lead" data-product="Wciągarka bramowa" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="offer__item rev">
+          <div class="offer__img"><img src="assets/img/biogazownia.webp" alt="Biogazownia z kopułami zbiorników" width="768" height="768" loading="lazy"></div>
+          <div class="offer__txt">
+            <h3>Biogazownie i osprzęt</h3>
+            <p>Włazy gazoszczelne · łańcuchy 316</p>
+            <button type="button" class="offer__go js-lead" data-product="Biogazownia / osprzęt" data-loc="oferta">Wyceń <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="proces" aria-labelledby="proc-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 id="proc-h">Jak działamy</h2>
+        <p>Cztery kroki. Bez zgadywania wymiarów.</p>
+      </div>
+      <ol class="proc" data-proc>
+        <li class="proc__step">
+          <span class="proc__n" aria-hidden="true">1</span>
+          <svg class="proc__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+          <h3>Zdjęcie studni</h3>
+          <p>Wyślij zdjęcie i&nbsp;model pompy. Telefon albo WhatsApp.</p>
+        </li>
+        <li class="proc__step">
+          <span class="proc__n" aria-hidden="true">2</span>
+          <svg class="proc__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16l9-9 3 3-9 9H6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          <h3>Dobór i rysunek</h3>
+          <p>Rysunek z&nbsp;wymiarami i&nbsp;wycena w&nbsp;24&nbsp;h.</p>
+        </li>
+        <li class="proc__step">
+          <span class="proc__n" aria-hidden="true">3</span>
+          <svg class="proc__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z M12 6l6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          <h3>Produkcja</h3>
+          <p>Stal nierdzewna AISI 304/316 lub ocynk ogniowy.</p>
+        </li>
+        <li class="proc__step">
+          <span class="proc__n" aria-hidden="true">4</span>
+          <svg class="proc__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="1.8" fill="#fff" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="17.5" r="1.8" fill="#fff" stroke="currentColor" stroke-width="1.7"/></svg>
+          <h3>Dostawa i montaż</h3>
+          <p>Cała Polska. Deklaracja CE w&nbsp;komplecie.</p>
+        </li>
+      </ol>
+      <div class="ctas ctas--center">
+        <a class="btn btn--dark" href="tel:+48601568161" data-ev="phone_click" data-loc="proces"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>601 568 161</a>
+        <button type="button" class="btn btn--blue js-lead" data-loc="proces">Wyceń żuraw</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OPINIE -->
+  <section class="sec sec--mist" id="opinie" aria-labelledby="op-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 id="op-h">Opinie klientów</h2>
+        <p>Wodociągi, wykonawcy, serwis, biogazownie.</p>
+      </div>
+      <div class="ops">
+        <figure class="op rev">
+          <p class="op__stars" aria-label="Ocena 5 na 5">★★★★★</p>
+          <blockquote>„Jeden żuraw przenośny obsługuje sześć naszych przepompowni. Wymiana pompy: jeden człowiek, kwadrans.”</blockquote>
+          <figcaption><b>Marek W.</b><span>Kierownik sieci kanalizacyjnej, zakład gospodarki komunalnej</span></figcaption>
+        </figure>
+        <figure class="op rev">
+          <p class="op__stars" aria-label="Ocena 5 na 5">★★★★★</p>
+          <blockquote>„Rysunek mieliśmy następnego dnia. Prowadnice 316 weszły na stopę co do milimetra.”</blockquote>
+          <figcaption><b>Anna K.</b><span>Inżynier budowy, generalny wykonawca</span></figcaption>
+        </figure>
+        <figure class="op rev">
+          <p class="op__stars" aria-label="Ocena 5 na 5">★★★★★</p>
+          <blockquote>„Trójnóg jeździ z&nbsp;nami w&nbsp;busie. Rozstawiamy go nad włazem w&nbsp;pięć minut.”</blockquote>
+          <figcaption><b>Piotr S.</b><span>Brygadzista, firma serwisująca pompownie</span></figcaption>
+        </figure>
+        <figure class="op rev">
+          <p class="op__stars" aria-label="Ocena 5 na 5">★★★★★</p>
+          <blockquote>„Mieszadła wyciągamy bez wchodzenia na zbiornik. Właz gazoszczelny trzyma od trzech sezonów.”</blockquote>
+          <figcaption><b>Tomasz R.</b><span>Właściciel biogazowni rolniczej</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="faq__head">
+        <h2 id="faq-h">FAQ</h2>
+        <p>Nie ma tu Twojego pytania? Zadzwoń — odpowiada konstruktor.</p>
+        <div class="ctas ctas--stack">
+          <a class="btn btn--dark" href="tel:+48601568161" data-ev="phone_click" data-loc="faq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>601 568 161</a>
+          <button type="button" class="btn btn--blue js-lead" data-loc="faq">Wyceń żuraw</button>
+        </div>
+      </div>
+      <div class="faq__list">
+        <details>
+          <summary>Czy żuraw trzeba zgłaszać do UDT?</summary>
+          <div><p>Nie. Żurawie ŻPR nie podlegają dozorowi UDT. Dostajesz znak CE i&nbsp;deklarację zgodności.</p></div>
+        </details>
+        <details>
+          <summary>Ocynk czy stal nierdzewna?</summary>
+          <div><p>Ocynk ogniowy — woda czysta i&nbsp;deszczowa. AISI 304 — ścieki komunalne. AISI 316 — ścieki agresywne, biogaz, chlorki.</p></div>
+        </details>
+        <details>
+          <summary>Jak dobrać udźwig?</summary>
+          <div><p>Masa pompy z&nbsp;łańcuchem plus zapas. Podaj model pompy — dobierzemy żuraw, wysięg i&nbsp;linę.</p></div>
+        </details>
+        <details>
+          <summary>Jeden żuraw do kilku studni?</summary>
+          <div><p>Tak. Wersja przenośna ŻPR/P: kielich w&nbsp;każdej studni, jeden żuraw dla wszystkich. Najcięższa część waży 12&nbsp;kg (ŻPR/P 150).</p></div>
+        </details>
+        <details>
+          <summary>Montaż na ścianie lub stropie?</summary>
+          <div><p>Tak. Kielich mocujemy do posadzki, stropu lub ściany — betonowej albo stalowej.</p></div>
+        </details>
+        <details>
+          <summary>Prowadnice do jakiej głębokości?</summary>
+          <div><p>Do 6&nbsp;m w&nbsp;standardzie, do 12&nbsp;m ze wspornikiem pośrednim. Kąt ustawienia co 5°.</p></div>
+        </details>
+        <details>
+          <summary>Ile trwa realizacja?</summary>
+          <div><p>Wycena w&nbsp;24&nbsp;h. Produkcja standardowych żurawi: zwykle 2–3 tygodnie. Wykonania nietypowe — po uzgodnieniu.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FINAŁ -->
+  <section class="final" id="kontakt" aria-labelledby="fin-h">
+    <img class="final__bg" src="assets/img/osadniki-panorama.webp" alt="" width="1890" height="500" loading="lazy">
+    <div class="wrap final__in">
+      <h2 id="fin-h">Pokaż nam studnię. <span>Resztę dobierzemy.</span></h2>
+      <p>Zdjęcie i&nbsp;model pompy wystarczą. Odpowiadamy w&nbsp;24&nbsp;h.</p>
+      <div class="ctas ctas--center" data-final-ctas>
+        <a class="btn btn--white btn--lg" href="tel:+48601568161" data-ev="phone_click" data-loc="final"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>601 568 161</a>
+        <button type="button" class="btn btn--blue btn--lg js-lead" data-loc="final">Wyceń żuraw</button>
+      </div>
+      <a class="final__wa js-wa-open" href="https://wa.me/48601568161" data-ev="whatsapp_click" data-loc="final">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>
+        albo wyślij zdjęcie na WhatsApp
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- 7. STOPKA -->
+<footer class="ft">
+  <div class="wrap ft__in">
+    <div class="ft__brand">
+      <img src="assets/img/logo.png" alt="Proma Jacek Daniel" width="407" height="72" loading="lazy">
+      <p>Żurawie słupowe, prowadnice, trójnogi i&nbsp;osprzęt do oczyszczalni oraz biogazowni.</p>
+    </div>
+    <div class="ft__col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48601568161" data-ev="phone_click" data-loc="footer"><b>601 568 161</b></a>
+      <a href="tel:+48697905169" data-ev="phone_click" data-loc="footer">697 905 169</a>
+      <a href="tel:+48618689868" data-ev="phone_click" data-loc="footer">61 868 98 68</a>
+      <a href="mailto:jacekdaniel@wp.pl" data-ev="email_click">jacekdaniel@wp.pl</a>
+    </div>
+    <div class="ft__col">
+      <h3>Adres</h3>
+      <p>PROMA Jacek Daniel Sp. z o.o.<br>ul. Wojskowa 8a/29<br>60-792 Poznań</p>
+      <a href="https://www.google.com/maps/place/PROMA+-+JACEK+DANIEL+-+%C5%BCurawie+s%C5%82upowe+i+tr%C3%B3jnogi/@52.3940693,16.8732723,17z" target="_blank" rel="noopener" data-ev="map_click">Mapa dojazdu ↗</a>
+    </div>
+    <div class="ft__col">
+      <h3>Oferta</h3>
+      <a href="#oferta">Żurawie słupowe</a>
+      <a href="#oferta">Prowadnice</a>
+      <a href="#oferta">Trójnogi</a>
+      <a href="#oferta">Wciągarki bramowe</a>
+    </div>
+  </div>
+  <div class="wrap ft__bottom">
+    <p>© 2026 PROMA Jacek Daniel Sp. z o.o.</p>
+    <p>Strona demonstracyjna</p>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<div class="wa" data-wa>
+  <div class="wa__card" hidden role="dialog" aria-label="Napisz na WhatsApp">
+    <div class="wa__top">
+      <span class="wa__av" aria-hidden="true">JD</span>
+      <p><b>Jacek Daniel</b><span>PROMA · zwykle odpowiada w ciągu godziny</span></p>
+      <button type="button" class="wa__x js-wa-close" aria-label="Zamknij">×</button>
+    </div>
+    <p class="wa__msg">Dzień dobry! Wyślij zdjęcie studni i&nbsp;model pompy — dobierzemy żuraw.</p>
+    <a class="btn btn--wa btn--block js-wa-link" href="https://wa.me/48601568161" target="_blank" rel="noopener" data-ev="whatsapp_click" data-loc="widget">Napisz na WhatsApp</a>
+  </div>
+  <button type="button" class="wa__nudge" hidden>Wyślij zdjęcie studni — dobierzemy żuraw</button>
+  <button type="button" class="wa__btn js-wa" aria-label="WhatsApp — napisz do nas" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>
+  </button>
+</div>
+
+<!-- pasek CTA (telefon) -->
+<div class="mbar" aria-label="Szybki kontakt">
+  <a class="btn btn--dark" href="tel:+48601568161" data-ev="phone_click" data-loc="mbar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Zadzwoń</a>
+  <button type="button" class="btn btn--blue js-lead" data-loc="mbar">Wyceń żuraw</button>
+</div>
+
+<!-- wycena: modal (komputer) / arkusz (telefon) -->
+<div class="sheet" id="lead" hidden>
+  <div class="sheet__scrim js-lead-close"></div>
+  <form class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="lead-h" novalidate>
+    <span class="sheet__grip" aria-hidden="true"></span>
+    <button type="button" class="sheet__x js-lead-close" aria-label="Zamknij">×</button>
+    <div class="sheet__form">
+      <p class="sheet__step">Krok <span data-stepn>1</span> z 2</p>
+      <h2 id="lead-h">Wycena w 24 h</h2>
+      <div class="step" data-step="1">
+        <p class="sheet__q" id="q-what">Czego potrzebujesz?</p>
+        <div class="chips" role="group" aria-labelledby="q-what">
+          <label class="chip"><input type="checkbox" name="what" value="Żuraw stały"><span>Żuraw stały</span></label>
+          <label class="chip"><input type="checkbox" name="what" value="Żuraw przenośny"><span>Żuraw przenośny</span></label>
+          <label class="chip"><input type="checkbox" name="what" value="Trójnóg"><span>Trójnóg</span></label>
+          <label class="chip"><input type="checkbox" name="what" value="Prowadnice"><span>Prowadnice</span></label>
+          <label class="chip"><input type="checkbox" name="what" value="Wciągarka bramowa"><span>Wciągarka bramowa</span></label>
+          <label class="chip"><input type="checkbox" name="what" value="Biogazownia / osprzęt"><span>Biogaz / osprzęt</span></label>
+        </div>
+        <label class="cfgnote" hidden><input type="checkbox" name="cfg" checked><span>Dołącz konfigurację: <b data-cfgtxt></b></span></label>
+        <label class="field"><span>Model lub masa pompy <small>(opcjonalnie)</small></span><input name="pump" autocomplete="off" placeholder="np. 85 kg"></label>
+        <button type="button" class="btn btn--blue btn--block js-next">Dalej</button>
+      </div>
+      <div class="step" data-step="2" hidden>
+        <label class="field"><span>Imię</span><input name="name" autocomplete="given-name" required></label>
+        <label class="field"><span>Telefon</span><input name="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        <p class="field__err" id="err-tel">Podaj numer — oddzwonimy z wyceną.</p>
+        <button type="submit" class="btn btn--blue btn--block">Wyślij — oddzwonimy</button>
+        <button type="button" class="linkbtn js-back">← Wróć</button>
+      </div>
+      <p class="sheet__fine">Wersja demonstracyjna: formularz niczego nie wysyła.</p>
+    </div>
+    <div class="sheet__done" hidden>
+      <svg class="sheet__check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 27l7 7 15-15" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>Dziękujemy!</h2>
+      <p class="js-done-txt">Oddzwonimy z wyceną.</p>
+      <button type="button" class="btn btn--dark js-lead-close">Zamknij</button>
+    </div>
+  </form>
+</div>
+
+<!-- podgląd zdjęć -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Zdjęcie realizacji">
+  <figure class="lb__fig"><img class="lb__img" alt=""><figcaption class="lb__cap"></figcaption></figure>
+  <button type="button" class="lb__x js-lb-close" aria-label="Zamknij">×</button>
+  <button type="button" class="lb__prev" aria-label="Poprzednie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" class="lb__next" aria-label="Następne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+
+<p class="toast" role="status" aria-live="polite"></p>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/scene-tex.js" defer></script>
+<script src="assets/js/crane3d.js" defer></script>
+</body>
+</html>
